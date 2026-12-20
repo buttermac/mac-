@@ -1,2 +1,1 @@
-# mac-
-https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGNiZ3B5ajJqMm9rZHJ5ZHJxd3YxNWpjNGRib2U3ZXFiemRhZ3FkcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0wNNkiSqC9EOAt58Hh/giphy.gif
+
